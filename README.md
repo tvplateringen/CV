@@ -61,6 +61,19 @@ The reference files in [`skill/references/`](./skill/references/) are standalone
 
 ---
 
+## Start From What You Already Have
+
+You don't need to start from scratch. Put your existing material in the [`input/`](./input/) folder, or attach it in Claude.ai. The skill reads it first and only asks about what's missing:
+
+- Your current CV or LinkedIn export
+- **Reference letters** (*werkgeversverklaring*, *Arbeitszeugnis*) and **performance reviews / peer feedback**: often the best source of achievements and numbers you'd forget
+- **Target job descriptions**, for tailoring
+- Your own notes, or output from other tools (for example, an experience database from an AI interview-prep workflow)
+
+Everything in `input/` except the README and examples is git-ignored, so your personal documents stay local. See [`input/README.md`](./input/README.md) for details, and [`input/examples/`](./input/examples/) for a fictional example of each type of input.
+
+---
+
 ## Knowledge Sources
 
 This skill was built by researching and synthesising best practices from:
@@ -96,7 +109,10 @@ resume-builder-skill/
 │       ├── bullet-writing-guide.md    ← XYZ/STAR formulas, action verbs
 │       ├── ats-and-keywords.md        ← ATS truths, keyword strategy
 │       └── common-mistakes.md         ← Anti-patterns to avoid
-└── examples/
+├── input/                             ← Your own documents go here (git-ignored)
+│   ├── README.md                      ← What to provide and why it helps
+│   └── examples/                      ← Fictional sample inputs (reference letter, review, JD, notes)
+└── examples/                          ← Sample OUTPUT
     ├── Example_Resume_EN.docx         ← Sample resume (Word, editable)
     └── Example_Resume_EN.pdf          ← Sample resume (PDF, print-ready)
 ```
@@ -135,7 +151,7 @@ The biggest myth in job searching is that "robots reject 75% of resumes." In rea
 
 ## Example Output
 
-The [`examples/`](./examples/) folder contains a sample resume generated with this skill, featuring:
+The [`examples/`](./examples/) folder contains a sample resume generated with this skill. Sample *inputs* are in [`input/examples/`](./input/examples/). The output example features:
 
 - A fictional senior software engineer profile ("Alex Morgan Rivera")
 - Proper Harvard-format structure with skills at the top
@@ -217,6 +233,10 @@ This fork adapts the [original skill](https://github.com/dabydat/resume-builder-
 - A new **Consistency** rule: consistent formatting, tense, style and terminology throughout
 - A new delivery step: **write the final version as Markdown first**, check it, then generate .docx and .pdf
 - A new delivery check: all sections are present and in the right order, otherwise ask the user
+
+**Start from existing input**
+- New [`input/`](./input/) folder for existing material (CV, reference letters, performance reviews, job descriptions, notes), git-ignored apart from its README and fictional examples
+- `SKILL.md` Step 1 now reads that input first, converts reference-letter and review wording into bullets, and asks only about gaps
 
 **Bullet guidance**
 - The number of bullets per role is simplified to current / previous / older roles, instead of fixed year ranges

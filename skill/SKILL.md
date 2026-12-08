@@ -34,7 +34,18 @@ This skill creates professional, high-standard resumes following Harvard Career 
 
 ### Step 1: Gather Information
 
-Before writing anything, collect:
+**Start from existing material, not from scratch.** Before asking questions, check whether the user has provided input documents, either attached to the conversation or in an `input/` folder in the working directory (ignore `input/examples/`, which holds fictional samples). Useful inputs include a current CV or LinkedIn export, reference letters (*werkgeversverklaring*, *Arbeitszeugnis*), performance reviews, peer feedback, target job descriptions, personal notes and experience databases from other tools.
+
+If input exists:
+1. Read all of it and extract roles, dates, achievements, metrics, domain context, skills and useful wording
+2. Convert reference-letter and review phrasing (often gerunds such as "Establishing…", "Leading…") into past-tense, XYZ-style bullets
+3. Treat numbers carefully: use the source's figures, mark estimates as estimates and never invent metrics
+4. Summarise what was found, list the gaps (missing dates, unquantified achievements, unclear domain context) and ask only about those
+5. If a job description is provided, use it for tailoring (see `references/ats-and-keywords.md`)
+
+If there is no input, ask whether the user has any of these documents before starting the full interview below.
+
+Make sure you have:
 
 1. **Full work history** — titles, companies, locations, dates, AND the domain/industry context of what each company does and what systems the user built
 2. **Technical skills** — languages, frameworks, databases, tools, cloud, architecture patterns

@@ -1,3 +1,8 @@
+# Personal input: everything in input/ stays local except the README and examples
+input/*
+!input/README.md
+!input/examples/
+
 # OS files
 .DS_Store
 Thumbs.db
