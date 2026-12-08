@@ -1,13 +1,13 @@
 ---
 name: resume-builder
-description: "Use this skill whenever the user wants to create, improve, optimize, review, or rewrite a resume, CV, curriculum vitae, or hoja de vida. Triggers include: any mention of 'resume', 'CV', 'curriculum', 'hoja de vida', 'job application', 'ATS optimization', 'resume review', 'cover letter', or requests to prepare documents for job applications. Also use when the user asks to tailor a resume to a specific job description, improve bullet points, add metrics/quantification, check ATS compatibility, translate a resume between languages, or create multiple versions of a resume. Use this skill even if the user just says 'help me get hired', 'optimize my application', 'I need to update my resume', or 'review my experience section'. Do NOT use for LinkedIn profile optimization, portfolio websites, or general document formatting unrelated to job applications."
+description: "Use this skill whenever the user wants to create, improve, optimise, review, or rewrite a resume, CV, curriculum vitae, or levensloop. Triggers include: any mention of 'resume', 'CV', 'curriculum', 'levensloop', 'sollicitatie', 'job application', 'ATS optimisation', 'resume review', 'cover letter', or requests to prepare documents for job applications. Also use when the user asks to tailor a resume to a specific job description, improve bullet points, add metrics/quantification, check ATS compatibility, translate a resume between languages, or create multiple versions of a resume. Use this skill even if the user just says 'help me get hired', 'optimise my application', 'I need to update my resume', or 'review my experience section'. Do NOT use for LinkedIn profile optimisation, portfolio websites, or general document formatting unrelated to job applications."
 ---
 
 # Resume / CV Builder — Harvard Standards & ATS Best Practices
 
 ## Overview
 
-This skill creates professional, high-standard resumes following Harvard Career Services guidelines, r/EngineeringResumes community best practices, and modern ATS (Applicant Tracking System) knowledge. It produces resumes that are optimized for both human recruiters (who spend 5-20 seconds scanning) and ATS parsing systems.
+This skill creates professional, high-standard resumes following Harvard Career Services guidelines, r/EngineeringResumes community best practices, and modern ATS (Applicant Tracking System) knowledge. It produces resumes that are optimised for both human recruiters (who spend 5-20 seconds scanning) and ATS parsing systems.
 
 **Before starting any resume work, read the relevant reference files:**
 - `references/format-and-structure.md` — Page layout, fonts, spacing, section ordering
@@ -22,7 +22,7 @@ This skill creates professional, high-standard resumes following Harvard Career 
 | User Request | Action |
 |---|---|
 | "Create my resume from scratch" | Full build: gather info → structure → write → format → deliver |
-| "Improve/optimize my existing resume" | Analyze current → identify issues → rewrite bullets → reformat |
+| "Improve/optimise my existing resume" | Analyse current → identify issues → rewrite bullets → reformat |
 | "Tailor resume to job description" | Extract keywords from JD → map to user's experience → rewrite targeted bullets |
 | "Review my resume" | Audit against checklist → provide specific feedback with examples |
 | "Create multiple versions" | Build base resume → create variants (1-page, 2-page, language versions) |
@@ -40,7 +40,7 @@ Before writing anything, collect:
 2. **Technical skills** — languages, frameworks, databases, tools, cloud, architecture patterns
 3. **Education** — degrees, institutions, dates
 4. **Projects** — personal, academic, open source
-5. **Target market** — US/international (English), LATAM/Spain (Spanish), or both
+5. **Target market** — International (English), Netherlands (Dutch), or both
 6. **Target roles** — what kind of positions they're applying for
 7. **Page preference** — 1 page (junior/mid), 2 pages (6+ years senior), or flexible
 
@@ -55,7 +55,7 @@ Before writing anything, collect:
 Follow the section order recommended by Harvard Career Services and r/EngineeringResumes:
 
 ```
-1. Name & Contact Information (centered)
+1. Name & Contact Information (centred)
 2. Technical Skills (for engineering/tech roles — put skills FIRST)
 3. Professional Experience (reverse chronological)
 4. Projects & Contributions (if relevant)
@@ -79,10 +79,15 @@ Or condensed: **Action Verb + What You Did + Technical Context + Business Impact
 - BAD: "Responsible for developing web applications"
 - GOOD: "Developed fintech web applications for credit management, card issuance, and transaction processing using React and NestJS, structured under Hexagonal Architecture and DDD"
 
+**Consistency**
+- Ensure consistent formatting, tense, and style throughout the resume
+- Ensure consistent use of terminology throughout the resume
+
 ### Step 4: Format and Deliver
 
 Read `references/format-and-structure.md` for the complete guide. Use the `docx` skill to create the Word document. Key specs:
 
+- **Page size:** A4 for Europe and most countries; US Letter only for US/Canada
 - **Font:** Calibri 10.5pt body, 16pt name, 11.5pt section headings
 - **Margins:** 0.75 inches all sides
 - **Line spacing:** 13pt
@@ -114,14 +119,13 @@ PDF conversion rules:
 ### For English Resumes
 - Use active voice, no personal pronouns (no "I", "my", "we")
 - Start every bullet with a strong action verb (see reference file)
-- Use US English spelling for US-targeted roles
+- Use British English spelling
 - Keep job titles in standard industry format
 
-### For Spanish Resumes
-- Maintain the same structure and principles
-- Use professional Spanish — avoid colloquialisms
+### For Dutch Resumes
+- Use professional Dutch — avoid colloquialisms
 - Keep technical terms in English when they're industry standard (e.g., "backend", "frontend", "DevOps", "SOLID", "CQRS")
-- Start bullets with action verbs in Spanish (Desarrolle, Implemente, Lidere, Disene, Construi, Optimice, Arquitecte)
+- Start bullets with action verbs in Dutch (Ontwikkelde, Implementeerde, Leidde, Ontwierp, Bouwde, Optimaliseerde, Automatiseerde)
 
 ### Bilingual Strategy
 When creating both versions, ensure they are NOT literal translations. Each version should read naturally in its language while conveying the same information and impact.
@@ -134,12 +138,13 @@ Run this checklist against every resume before delivering:
 
 **Format:**
 - [ ] Name fits on one line without truncation (max 16pt)
+- [ ] Page size matches the target market (A4 for Europe, US Letter for US/Canada) in both .docx and .pdf
 - [ ] Single-column layout, no tables for layout, no graphics/icons
-- [ ] Font is Calibri/Arial, minimum 10.5pt body, black color
+- [ ] Font is Calibri/Arial, minimum 10.5pt body, black colour
 - [ ] White space is balanced — not too cramped, not too sparse
 - [ ] Dates use en dashes (–) not hyphens (-), with spaces around them
 - [ ] Dates are right-aligned, bullets don't extend past dates
-- [ ] URLs are plain text (no color, no underline, no "Email:" prefixes, no https://www.)
+- [ ] URLs are plain text (no colour, no underline, no "Email:" prefixes, no https://www.)
 
 **Content:**
 - [ ] No personal pronouns (I, my, we, our)
@@ -148,7 +153,7 @@ Run this checklist against every resume before delivering:
 - [ ] Every experience describes the DOMAIN (industry, system type, data sensitivity)
 - [ ] Metrics/quantification present where possible (use digits: 8, not "eight")
 - [ ] Technologies listed per role AND in skills section
-- [ ] No superfluous verbs (spearheaded, orchestrated, utilized, leveraged)
+- [ ] No superfluous verbs (spearheaded, orchestrated, utilised, leveraged)
 - [ ] No excessive adjectives/adverbs (excellent, innovative, strategically)
 - [ ] Section names follow standard: "Experience", "Skills", "Projects", "Education"
 - [ ] Dates are consistent format with "Present" for current role (not "Current"/"Now")
@@ -157,6 +162,8 @@ Run this checklist against every resume before delivering:
 - [ ] No internal company jargon or project names only insiders would understand
 
 **Delivery:**
+- [ ] Check that all sections are present and correctly ordered, if not ask the user for clarification
+- [ ] Create final .md version first, when verified generate other formats (e.g., .docx, .pdf)
 - [ ] PDF version generated from final .docx
 - [ ] PDF is text-based (verified with pdftotext — text is extractable)
 - [ ] PDF page count matches expectations

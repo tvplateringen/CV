@@ -4,7 +4,7 @@
 
 A `.skill` file is a **packaged skill for Claude AI**. It's essentially a `.zip` archive that contains all the instructions and reference files Claude needs to perform a specific task with expert-level quality.
 
-When you install a skill, Claude gains access to specialized knowledge and processes that it uses automatically when it detects a relevant request.
+When you install a skill, Claude gains access to specialised knowledge and processes that it uses automatically when it detects a relevant request.
 
 Think of it like installing a plugin: once installed, Claude will use it whenever you ask about resumes, CVs, or job applications.
 
@@ -37,10 +37,10 @@ resume-builder-skill/
 
 After installation, simply ask Claude things like:
 - "Help me create my resume"
-- "Optimize my CV for this job description"
+- "Optimise my CV for this job description"
 - "Review my resume and give me feedback"
 
-Claude will automatically use the skill's knowledge to give you Harvard-standard, ATS-optimized advice.
+Claude will automatically use the skill's knowledge to give you Harvard-standard, ATS-optimised advice.
 
 ### Method 2: Claude Code (For Developers)
 
@@ -48,10 +48,11 @@ If you're using Claude Code (the CLI tool), copy the skill folder directly:
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/resume-builder-skill.git
+git clone https://github.com/tvplateringen/CV.git
 
-# Copy skill to your skills directory
-cp -r resume-builder-skill/skill/ ~/.claude/skills/user/resume-builder/
+# Copy skill to your personal skills directory
+mkdir -p ~/.claude/skills
+cp -r CV/skill ~/.claude/skills/resume-builder
 ```
 
 ### Method 3: Manual (Read the Files Yourself)
@@ -76,4 +77,4 @@ To update to a newer version, simply re-upload the new `.skill` file. It will re
 → The file contains compressed data. If you want to inspect the contents, rename it to `.zip` and extract it.
 
 **"Claude doesn't seem to use the skill"**
-→ Make sure your request relates to resumes or job applications. Try specific phrases like "help me build my resume" or "optimize my CV."
+→ Make sure your request relates to resumes or job applications. Try specific phrases like "help me build my resume" or "optimise my CV."

@@ -7,8 +7,9 @@
 ## Page Layout Specifications
 
 ### Page Size
-- **US Letter:** 8.5 x 11 inches (for US/international applications)
-- **A4:** 210 x 297 mm (for European applications — rarely needed)
+- **A4:** 210 x 297 mm — use for applications in Europe (incl. Germany and the Netherlands) and most of the world
+- **US Letter:** 8.5 x 11 inches — use only for US/Canadian applications
+- Set the same page size in both the .docx and the .pdf
 
 ### Margins
 - **Recommended:** 0.75 inches (1.9 cm) all sides
@@ -34,7 +35,7 @@ Use universally supported, ATS-safe fonts:
 | Name | 16pt | Bold |
 | Section headings | 11.5pt | Bold |
 | Body text / bullets | 10.5pt | Regular |
-| Technology lines | 9.5pt | Italic, gray (#505050) |
+| Technology lines | 9.5pt | Italic, grey (#505050) |
 | Contact info | 10.5pt | Regular |
 
 **Minimum readable size:** 10pt. Never go below this.
@@ -60,8 +61,8 @@ Use universally supported, ATS-safe fonts:
 
 ### For Experienced Engineers (3+ years)
 ```
-1. Name (centered, bold, 16pt)
-2. Contact Information (centered, one line)
+1. Name (centred, bold, 16pt)
+2. Contact Information (centred, one line)
 3. TECHNICAL SKILLS
 4. PROFESSIONAL EXPERIENCE
 5. PROJECTS & CONTRIBUTIONS (optional)
@@ -70,8 +71,8 @@ Use universally supported, ATS-safe fonts:
 
 ### For Junior Engineers / Recent Graduates
 ```
-1. Name (centered, bold, 16pt)
-2. Contact Information (centered, one line)
+1. Name (centred, bold, 16pt)
+2. Contact Information (centred, one line)
 3. EDUCATION (first, with GPA if >3.5, relevant coursework)
 4. TECHNICAL SKILLS
 5. EXPERIENCE (internships, part-time, freelance)
@@ -106,10 +107,10 @@ Harvard Career Services states: "List headings in order of importance." For expe
 - Write URLs in plain text — no masking as hyperlink text
 - Do NOT preface with "Email:", "GitHub:", "Portfolio:"
 - Do NOT include https://www.
-- Do NOT underline, italicize, or color URLs (links should NOT stand out visually)
+- Do NOT underline, italicize, or colour URLs (links should NOT stand out visually)
 - URLs should still be clickable hyperlinks in the document — just styled as black, regular text
 
-**Format:** Single line, centered, separated by pipes ( | )
+**Format:** Single line, centred, separated by pipes ( | )
 ```
 name@gmail.com   |   github.com/username   |   linkedin.com/in/profile
 ```
@@ -148,7 +149,7 @@ Technologies: list, of, technologies, used
 
 ### Technology Lines
 - Placed after all bullets for each experience
-- Slightly smaller font (9.5pt), italic, gray color
+- Slightly smaller font (9.5pt), italic, grey colour
 - Prefix with "Technologies:" (bold italic)
 - List only technologies actually used in that role
 - Also duplicate key technologies in the Skills section at the top

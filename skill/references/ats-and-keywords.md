@@ -36,7 +36,7 @@ An Applicant Tracking System is a **database and workflow management tool** for 
 **FALSE for modern ATS.** All major ATS systems (Greenhouse, Workday, iCIMS, Lever) parse PDFs correctly. The only exception might be very old, legacy systems. Both .docx and .pdf are safe.
 
 ### Myth 4: "You need exact keyword matches"
-**MOSTLY FALSE.** Modern ATS systems recognize synonyms and variations. "Software Engineer" matches "Software Developer". "Project Management" matches "managed projects". However, using the exact phrasing from the job description is still a good practice — not because ATS requires it, but because humans scan for familiar terms.
+**MOSTLY FALSE.** Modern ATS systems recognise synonyms and variations. "Software Engineer" matches "Software Developer". "Project Management" matches "managed projects". However, using the exact phrasing from the job description is still a good practice — not because ATS requires it, but because humans scan for familiar terms.
 
 ### Myth 5: "Put keywords in white text to trick the ATS"
 **TERRIBLE IDEA.** This has never reliably worked and can get your application flagged or rejected. Many recruiters know about this trick and view it as dishonest.
@@ -48,9 +48,9 @@ An Applicant Tracking System is a **database and workflow management tool** for 
 
 ## What Actually Matters for Getting Past Screening
 
-Since humans (not robots) do the screening, optimize for HUMAN readability:
+Since humans (not robots) do the screening, optimise for HUMAN readability:
 
-### 1. First-Scan Optimization (5-Second Test)
+### 1. First-Scan Optimisation (5-Second Test)
 A recruiter spends 5 seconds on your resume initially. In that time, they should be able to identify:
 - Your current/most recent job title
 - Your most relevant technical skills
@@ -123,7 +123,7 @@ When tailoring a resume to a specific job description:
 Read the JD and highlight:
 - Required technologies (MUST have these on your resume if you know them)
 - Preferred technologies (nice to have)
-- Soft skills they emphasize (leadership, communication, collaboration)
+- Soft skills they emphasise (leadership, communication, collaboration)
 - Domain/industry keywords (fintech, healthcare, etc.)
 - Seniority signals (mentoring, architecture decisions, cross-team)
 

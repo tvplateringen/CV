@@ -58,7 +58,7 @@ Full HTML provided by user. Last revised June 9, 2024 by EngResumeBot.
 - LinkedIn unnecessary, phone unnecessary
 - 1 email only (Gmail/Outlook), no GitHub if empty
 - Plain text URLs, no "Email:", "GitHub:", "Portfolio:" prefixes
-- No https://www., no underline/italicize/color on URLs
+- No https://www., no underline/italicize/colour on URLs
 
 ### Work Experience
 - Named "Work Experience" or "Experience" (NOT "Professional Experience")
@@ -75,10 +75,10 @@ Full HTML provided by user. Last revised June 9, 2024 by EngResumeBot.
 - **Use digits not spelled-out numbers: 8 not "eight"**
 
 ### Action Verbs (wiki-specific lists)
-- **Good:** analyzed, architected, automated, built, created, decreased, designed, developed, implemented, improved, optimized, published, reduced, refactored
-- **Bad:** aided, assisted, coded, collaborated, communicated, executed, exposed to, gained experience, helped, participated, programmed, ran, used, utilized, worked on
+- **Good:** analysed, architected, automated, built, created, decreased, designed, developed, implemented, improved, optimised, published, reduced, refactored
+- **Bad:** aided, assisted, coded, collaborated, communicated, executed, exposed to, gained experience, helped, participated, programmed, ran, used, utilised, worked on
 - **Superfluous/awkward (AVOID):** amplified, conceptualized, crafted, elevated, employed, engaged, engineered, enhanced, ensured, fostered, headed, honed, innovated, mastered, orchestrated, perfected, pioneered, revolutionized, spearheaded, transformed
-- **Frequently misused:** leverage, enhance, utilize
+- **Frequently misused:** leverage, enhance, utilise
 
 ### STAR/XYZ/CAR
 - STAR: Situation, Task, Action, Results
@@ -87,7 +87,7 @@ Full HTML provided by user. Last revised June 9, 2024 by EngResumeBot.
 - Move metrics towards start of bullet if quantifiable
 
 ### Education
-- No coursework unless extremely specialized
+- No coursework unless extremely specialised
 - No high school, no schools without degree
 - Only graduation date (no start dates, no ranges)
 - GPA only if >3.75, remove after first full-time job
@@ -129,7 +129,7 @@ Full HTML provided by user. Last revised June 9, 2024 by EngResumeBot.
 - **Extracted:** 5-minute max review time, cohesive story, repeatability principle, class projects as hack, Co-Founder title caution, personality matters, project cliches list, no Excel/Word as skills, no skill pie charts, LaTeX signals effort, brag about project metrics, coursework generally unhelpful
 
 ### 3.4 The Tech Resume Inside Out — Checklist (user-provided)
-- **Extracted:** 12-point checklist: no photo, max 4 contact links, all links work, 5-second scan test, simple design, concise bullets, minimal bolding, consistent formatting, no internal jargon, no languages/references sections, links should NOT stand out with color
+- **Extracted:** 12-point checklist: no photo, max 4 contact links, all links work, 5-second scan test, simple design, concise bullets, minimal bolding, consistent formatting, no internal jargon, no languages/references sections, links should NOT stand out with colour
 
 ---
 
@@ -177,6 +177,6 @@ Full HTML provided by user. Last revised June 9, 2024 by EngResumeBot.
 | Page count | 1 page unless 10+ years | Harvard/Orosz: 2 pages OK for senior | Both perspectives noted |
 | Section name | "Skills" only | Many use "Technical Skills" | Both acceptable, noted |
 | LinkedIn | Unnecessary | Widely recommended elsewhere | Noted as wiki opinion |
-| URL styling | No color/underline | Standard practice for clickable links | Context-dependent |
+| URL styling | No colour/underline | Standard practice for clickable links | Context-dependent |
 | "Spearheaded" etc. | Superfluous/avoid | Harvard lists as "good" | Wiki warning noted |
 | Bullet periods | Never | Not addressed elsewhere | Wiki rule adopted |

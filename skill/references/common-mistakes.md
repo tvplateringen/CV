@@ -8,7 +8,7 @@
 1. Spelling and grammar errors
 2. Missing email and phone information
 3. Using passive language instead of action words
-4. Not well organized, concise, or easy to skim
+4. Not well organised, concise, or easy to skim
 5. Not demonstrating results
 
 ---
@@ -23,7 +23,7 @@
 | Tables for layout | Content order gets scrambled | Use tabs and spacing |
 | Fancy/custom fonts | May not render; ATS may not parse | Calibri, Arial, or Garamond |
 | Headers/footers with key info | Many ATS skip headers/footers | Put everything in body |
-| Color-heavy design | Prints badly in B&W; distracts | Black text, minimal color |
+| Colour-heavy design | Prints badly in B&W; distracts | Black text, minimal colour |
 | Name too large (20pt+) | Gets truncated on some screens/printers | 16pt max for name |
 | Font too small (<10pt) | Unreadable for humans | 10.5pt minimum for body |
 | Cramped margins (<0.6in) | Feels dense, hard to read | 0.75in recommended |
@@ -45,7 +45,7 @@
 Listing what your job was instead of what you accomplished:
 
 **BAD:** "Responsible for maintaining database systems"
-**GOOD:** "Optimized database queries by 30% through schema redesign, preventing server overloads across applications handling millions of daily requests"
+**GOOD:** "Optimised database queries by 30% through schema redesign, preventing server overloads across applications handling millions of daily requests"
 
 ### Missing Domain Context (Second Most Common)
 Writing generic technical descriptions instead of industry-specific ones:
@@ -105,7 +105,7 @@ Writing generic technical descriptions instead of industry-specific ones:
 - "Responsible for" → replace with specific action verb
 - "Helped" → replace with "Collaborated on", "Contributed to", "Enabled"
 - "Worked on" → replace with "Developed", "Built", "Implemented"
-- "Utilized" → just say "Used" or better yet, describe the action
+- "Utilised" → just say "Used" or better yet, describe the action
 - "Various" / "Multiple" → be specific (name them or give a number)
 - "Etc." → either list them or cut the sentence
 - "Successfully" → redundant (you wouldn't list failures)
@@ -148,11 +148,13 @@ Writing generic technical descriptions instead of industry-specific ones:
 - NO physical address (city/state optional)
 - Professional email only (no funny handles)
 
-### LATAM / Spanish Applications
+### Netherlands / European Applications
 - Same rules as above generally apply
+- Use A4 paper size, not US Letter
+- A photo is optional in the Netherlands (and more common in Germany); leave it out unless the employer or market expects one
+- Many Dutch tech employers accept (or prefer) an English CV; write in Dutch when the job ad is in Dutch
 - Technical terms stay in English (backend, frontend, DevOps, SOLID, CQRS, etc.)
 - Don't literally translate — adapt naturally
-- RUT, cedula, DNI references are appropriate when describing systems that handle these
 
 ---
 

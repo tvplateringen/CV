@@ -22,10 +22,10 @@ This is the gold standard for resume bullets. Every bullet should ideally contai
 > Developed fintech web applications for credit management and transaction processing using React and NestJS, serving 50K+ active users across multiple financial products
 
 **BAD:**
-> Worked on database optimization
+> Worked on database optimisation
 
 **GOOD:**
-> Optimized database queries by 30% through schema redesign and index optimization, preventing server overloads across high-traffic applications handling millions of daily requests
+> Optimised database queries by 30% through schema redesign and index optimisation, preventing server overloads across high-traffic applications handling millions of daily requests
 
 ---
 
@@ -48,10 +48,10 @@ When a bullet needs more context, use STAR condensed into 1-2 lines:
 ### STRONG Verbs (Use These)
 
 **Technical / Engineering:**
-Analyzed, Architected, Automated, Built, Configured, Created, Debugged, Decreased, Deployed, Designed, Developed, Implemented, Improved, Integrated, Migrated, Optimized, Programmed, Published, Reduced, Refactored, Scaled, Standardized, Streamlined
+Analysed, Architected, Automated, Built, Configured, Created, Debugged, Decreased, Deployed, Designed, Developed, Implemented, Improved, Integrated, Migrated, Optimised, Programmed, Published, Reduced, Refactored, Scaled, Standardised, Streamlined
 
 **Leadership:**
-Coordinated, Defined, Delegated, Directed, Established, Led, Managed, Mentored, Oversaw, Prioritized, Supervised
+Coordinated, Defined, Delegated, Directed, Established, Led, Managed, Mentored, Oversaw, Prioritised, Supervised
 
 **Analysis / Problem-Solving:**
 Assessed, Audited, Diagnosed, Evaluated, Identified, Investigated, Resolved, Tested, Troubleshot, Validated
@@ -60,7 +60,7 @@ Assessed, Audited, Diagnosed, Evaluated, Identified, Investigated, Resolved, Tes
 Consulted, Documented, Facilitated, Liaised, Presented, Translated (business-to-technical)
 
 **Impact / Achievement:**
-Accelerated, Achieved, Boosted, Decreased, Delivered, Eliminated, Exceeded, Expanded, Improved, Increased, Minimized, Reduced, Strengthened
+Accelerated, Achieved, Boosted, Decreased, Delivered, Eliminated, Exceeded, Expanded, Improved, Increased, Minimised, Reduced, Strengthened
 
 ### SUPERFLUOUS / AWKWARD Verbs (Avoid per r/EngineeringResumes)
 
@@ -68,7 +68,7 @@ The wiki explicitly flags these as unnecessarily complex or vague. While some ap
 
 amplified, conceptualized, crafted, elevated, employed, engaged, engineered, enhanced, ensured, fostered, headed, honed, innovated, mastered, orchestrated, perfected, pioneered, revolutionized, spearheaded, transformed
 
-**Frequently misused:** leverage, enhance, utilize (see r/EngineeringResumes wiki for detailed explanations)
+**Frequently misused:** leverage, enhance, utilise (see r/EngineeringResumes wiki for detailed explanations)
 
 ### WEAK Verbs (NEVER Use These)
 | Weak Verb | Why It's Bad | Replace With |
@@ -78,17 +78,28 @@ amplified, conceptualized, crafted, elevated, employed, engaged, engineered, enh
 | Worked on | Vague, no action | Developed, Built, Implemented |
 | Assisted | Sounds junior regardless of seniority | Supported, Enabled, Facilitated |
 | Handled | Generic | Managed, Processed, Resolved |
-| Utilized | Pretentious version of "used" | Used, Applied, Leveraged |
+| Utilised | Pretentious version of "used" | Used, Applied, Leveraged |
 | Participated in | No ownership | Contributed to, Co-led |
 | Was involved in | Maximum vagueness | [Describe what you actually did] |
 
-### Spanish Action Verbs (Equivalents)
+### Dutch Action Verbs (Equivalents)
 
-**Technical:** Arquitecte, Automatice, Construi, Configure, Depure, Desplegue, Disene, Desarrolle, Implemente, Integre, Migre, Optimice, Programe, Refactorice, Escale, Estandarice
+Use the simple past tense (onvoltooid verleden tijd) for completed roles, e.g. "Ontwikkelde…", "Leidde…". Use the present tense for the current role only if the whole CV does so consistently.
 
-**Leadership:** Coordine, Defini, Dirigi, Estableci, Lidere, Gestione, Supervise
+**Technical / Engineering:**
+Analyseerde, Ontwierp de architectuur van, Automatiseerde, Bouwde, Configureerde, Creëerde, Debugde, Verlaagde, Rolde uit, Ontwierp, Ontwikkelde, Implementeerde, Verbeterde, Integreerde, Migreerde, Optimaliseerde, Programmeerde, Publiceerde, Verminderde, Herstructureerde, Schaalde op, Standaardiseerde, Stroomlijnde
 
-**Impact:** Acelere, Logre, Incremente, Reduje, Mejore, Elimine, Fortaleci
+**Leadership:**
+Coördineerde, Definieerde, Delegeerde, Stuurde aan, Zette op, Leidde, Beheerde, Begeleidde, Hield toezicht op, Prioriteerde, Superviseerde
+
+**Analysis / Problem-Solving:**
+Beoordeelde, Auditeerde, Diagnosticeerde, Evalueerde, Identificeerde, Onderzocht, Loste op, Testte, Spoorde problemen op, Valideerde
+
+**Communication / Collaboration:**
+Adviseerde, Documenteerde, Faciliteerde, Onderhield contact met, Presenteerde, Vertaalde (bedrijfsbehoeften naar technische oplossingen)
+
+**Impact / Achievement:**
+Versnelde, Behaalde, Verhoogde, Verlaagde, Leverde op, Elimineerde, Overtrof, Breidde uit, Verbeterde, Minimaliseerde, Verminderde, Versterkte
 
 ---
 
@@ -96,7 +107,7 @@ amplified, conceptualized, crafted, elevated, employed, engaged, engineered, enh
 
 ### When You Have Hard Metrics
 Use them directly:
-- "Optimized queries by 30%"
+- "Optimised queries by 30%"
 - "Led teams of 4-6 engineers"
 - "Handling millions of daily requests"
 - "Serving 50K+ active users"
@@ -144,12 +155,11 @@ Not just numbers — any concrete detail that shows scope:
 | Role Recency | Bullets |
 |---|---|
 | Current role | 5-7 bullets |
-| Previous role (1-3 years ago) | 4-6 bullets |
-| Older roles (3-5 years ago) | 3-4 bullets |
-| Old roles (5+ years ago) | 2-3 bullets |
+| Previous role | 4-6 bullets |
+| Old roles | 2-3 bullets |
 
 ### Priority of Bullet Content
-For each role, prioritize bullets in this order:
+For each role, prioritise bullets in this order:
 1. **Domain-specific accomplishments** — what industry, what kind of system, what sensitive data
 2. **Technical architecture decisions** — patterns, architecture, design choices
 3. **Measurable impact** — metrics, scale, business results
@@ -168,7 +178,7 @@ Generic bullet:
 Domain-rich bullet:
 > Developed fintech web applications for credit management systems, card issuance and delivery, payment links, and transaction processing using React and NestJS, structured under Hexagonal Architecture and DDD
 
-The domain context transforms a generic developer into a specialized professional with relevant industry experience. This is what makes companies say "this person understands our business."
+The domain context transforms a generic developer into a specialised professional with relevant industry experience. This is what makes companies say "this person understands our business."
 
 ### Domain Descriptors to Always Include
 - **Fintech:** credit management, card issuance, payment processing, transaction systems, financial data
@@ -176,7 +186,7 @@ The domain context transforms a generic developer into a specialized professiona
 - **Security:** surveillance systems, access control, ID verification, traceability, security monitoring
 - **Logistics:** cargo tracking, inventory management, supply chain, dispatch, fleet management
 - **Healthcare:** patient data, clinical systems, regulatory compliance (HIPAA)
-- **E-commerce:** product catalogs, shopping carts, payment integration, order fulfillment
+- **E-commerce:** product catalogues, shopping carts, payment integration, order fulfilment
 - **Construction/Industrial:** equipment tracking, hauling operations, driver hour logging, SAP integration
 
 ---
